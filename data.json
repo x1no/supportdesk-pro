@@ -1,0 +1,113 @@
+[
+  {
+    "id": 2048,
+    "customer": "Alex Morgan",
+    "email": "alex.morgan@northstar.io",
+    "subject": "Unable to reset account password",
+    "description": "The password reset email is not arriving. The customer checked spam and tried requesting a new link twice.",
+    "priority": "High",
+    "status": "Open",
+    "created": "Oct 21, 2026",
+    "updated": "12 min ago",
+    "notes": [
+      {
+        "text": "Customer confirmed the email address is correct. Needs follow-up.",
+        "date": "Today · 9:42 AM"
+      }
+    ]
+  },
+  {
+    "id": 2047,
+    "customer": "Sofia Petrova",
+    "email": "sofia@brightlabs.co",
+    "subject": "Contacts not syncing with CRM",
+    "description": "Contacts from an external CRM integration are not appearing in the contact list.",
+    "priority": "Medium",
+    "status": "In Progress",
+    "created": "Oct 21, 2026",
+    "updated": "38 min ago",
+    "notes": [
+      {
+        "text": "Asked customer to confirm integration permissions.",
+        "date": "Today · 9:18 AM"
+      }
+    ]
+  },
+  {
+    "id": 2046,
+    "customer": "Daniel Reed",
+    "email": "daniel@reedconsulting.com",
+    "subject": "Question about user permissions",
+    "description": "Customer needs help understanding the difference between standard and admin access.",
+    "priority": "Low",
+    "status": "Resolved",
+    "created": "Oct 20, 2026",
+    "updated": "1 hr ago",
+    "notes": [
+      {
+        "text": "Shared the permissions guide. Customer confirmed the issue is resolved.",
+        "date": "Yesterday · 4:30 PM"
+      }
+    ]
+  },
+  {
+    "id": 2045,
+    "customer": "Maya Chen",
+    "email": "maya@orbitcommerce.com",
+    "subject": "Dashboard report shows incorrect totals",
+    "description": "The monthly revenue report does not match the customer's exported figures.",
+    "priority": "High",
+    "status": "In Progress",
+    "created": "Oct 20, 2026",
+    "updated": "2 hrs ago",
+    "notes": []
+  },
+  {
+    "id": 2044,
+    "customer": "James Wilson",
+    "email": "j.wilson@atlasgroup.com",
+    "subject": "How to add a new team member",
+    "description": "Customer is onboarding a new colleague and needs help with account access.",
+    "priority": "Low",
+    "status": "Resolved",
+    "created": "Oct 19, 2026",
+    "updated": "Yesterday",
+    "notes": []
+  },
+  {
+    "id": 2043,
+    "customer": "Elena Dimitrova",
+    "email": "elena@studioe.bg",
+    "subject": "Email campaign failed to send",
+    "description": "Campaign remained in draft status after the scheduled send time.",
+    "priority": "Medium",
+    "status": "Open",
+    "created": "Oct 19, 2026",
+    "updated": "Yesterday",
+    "notes": []
+  },
+  {
+    "id": 2042,
+    "customer": "Noah Bennett",
+    "email": "noah@bennett.dev",
+    "subject": "Unable to connect calendar",
+    "description": "Calendar integration displays an authorization error.",
+    "priority": "Medium",
+    "status": "Resolved",
+    "created": "Oct 18, 2026",
+    "updated": "2 days ago",
+    "notes": []
+  },
+  {
+    "id": 2041,
+    "customer": "Isabella Rossi",
+    "email": "isabella@rossi.design",
+    "subject": "Duplicate customer records",
+    "description": "Several customer records appear twice after a data import.",
+    "priority": "High",
+    "status": "Open",
+    "created": "Oct 18, 2026",
+    "updated": "2 days ago",
+    "notes": []
+  }
+]
