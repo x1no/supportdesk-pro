@@ -1,46 +1,112 @@
-# SupportDesk Pro — Customer Support Operations Dashboard
+# SupportDesk Pro
 
-A dark-themed, responsive front-end portfolio application built with HTML, CSS and vanilla JavaScript.
+**A Customer Support Ticket Management Dashboard**
 
-## Features
-- Overview dashboard with ticket KPIs and visual summaries
-- Ticket creation with customer, email, subject, description, priority and status
-- Ticket search, status tabs, priority filters and sorting
-- Ticket detail view with status updates and internal notes
-- Customer directory generated from ticket records
-- Analytics for status, priority, resolution rate and customer counts
-- CSV export and JSON backup/import
-- Local data persistence with `localStorage`
-- Responsive navigation and layouts
+SupportDesk Pro is a responsive customer support operations dashboard built with HTML, CSS, vanilla JavaScript, and Node.js. It demonstrates common customer support workflows, including ticket management, customer records, analytics, and data handling.
 
-## Run locally (recommended: with the API)
-1. Install Node.js 18 or later.
-2. Download and extract the ZIP.
-3. Open a terminal in the project folder.
-4. Run `node server.js`.
-5. Open `http://localhost:3000` in your browser.
+## Dashboard Preview
 
-The included Node.js server uses only built-in modules. Ticket records are persisted to `data.json` in the project folder.
+*A screenshot of the application will be added here.*
 
-You can also open `index.html` directly for a browser-only fallback. In that mode, data is stored in localStorage and the API features are unavailable.
+## Key Features
 
-## Technology
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- Node.js built-in HTTP server
-- JSON file persistence (`data.json`)
-- Browser localStorage fallback and File APIs
+- **Dashboard Overview** — Ticket KPIs and visual summaries.
+- **Ticket Management** — Create, view, update, and delete support tickets.
+- **Search & Filtering** — Search tickets and filter by status and priority.
+- **Ticket Details** — Manage ticket status and add internal notes.
+- **Customer Directory** — View customer records generated from ticket data.
+- **Analytics** — Review ticket status, priority distribution, resolution rate, and customer counts.
+- **Data Export** — Export ticket records as CSV.
+- **Data Backup** — Import and export JSON backups.
+- **Data Persistence** — Store ticket records locally using a Node.js API and JSON file.
+- **Responsive Interface** — Dark-themed dashboard designed for different screen sizes.
 
-## Important limitations
-This is a learning/portfolio demo, not a production support platform. The API persists tickets to a local JSON file; it is not a hosted database. It does not include authentication, role permissions, real email delivery, real-time collaboration, or a connection to HubSpot or another CRM. Customer records and activity figures are fictional sample data.
+## Technology Stack
 
-## Suggested next steps for a production version
-- Build a backend API and database
-- Add authentication and role-based permissions
-- Add server-side validation and audit logs
-- Add automated tests
-- Add real integrations and notification delivery
+| Technology | Purpose |
+|---|---|
+| HTML5 | Application structure |
+| CSS3 | Styling and responsive layouts |
+| JavaScript | Application logic and interactions |
+| Node.js | Lightweight HTTP server and API |
+| JSON | Local ticket data storage |
+| LocalStorage | Browser-only fallback persistence |
 
-## Portfolio description
-"Designed and built a responsive customer support dashboard using HTML, CSS, vanilla JavaScript and a lightweight Node.js API. Implemented ticket workflows, filtering, search, status management, internal notes, customer views, analytics, CSV export, JSON backup/import and local JSON-file persistence."
+## Getting Started
+
+### Prerequisites
+
+- Node.js 18 or later
+- A modern web browser
+
+### Installation
+
+1. Download or clone this repository.
+2. Open the project folder in your terminal.
+3. Start the local server:
+
+```bash
+node server.js
+```
+
+4. Open the application:
+
+```text
+http://localhost:3000
+```
+
+The application uses Node.js built-in modules and does not require additional npm packages.
+
+### Browser-only Mode
+
+You can also open `index.html` directly in a browser.
+
+In this mode, the application uses browser `localStorage` for data persistence. API functionality is unavailable.
+
+## Project Structure
+
+```text
+supportdesk-pro/
+├── app.js
+├── data.json
+├── index.html
+├── README.md
+├── server.js
+└── styles.css
+```
+
+## Data & Architecture
+
+The application uses a lightweight Node.js HTTP server to serve the frontend and provide ticket API endpoints.
+
+Ticket records are stored locally in `data.json`. When the API is unavailable, the application falls back to browser `localStorage`.
+
+## Project Scope & Limitations
+
+SupportDesk Pro is an educational portfolio project and is not intended for production use.
+
+Current limitations include:
+
+- No user authentication or role-based permissions.
+- No hosted database.
+- No real email delivery or notification system.
+- No real-time collaboration.
+- No integration with HubSpot or other CRM platforms.
+- Sample customer records and activity data are fictional.
+
+## Potential Future Improvements
+
+- Integrate a dedicated database.
+- Implement authentication and role-based access.
+- Add server-side validation and audit logging.
+- Introduce automated testing.
+- Add real CRM integrations and notification services.
+
+## About This Project
+
+SupportDesk Pro was built as a practical project to explore customer support workflows and frontend/backend development fundamentals.
+
+It combines an interactive dashboard with ticket management, customer records, analytics, data export, and a lightweight Node.js API.
+
+**Developer:** Toma Georgiev  
+**GitHub:** [@x1no](https://github.com/x1no)
