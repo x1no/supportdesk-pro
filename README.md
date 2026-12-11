@@ -6,7 +6,7 @@ SupportDesk Pro is a responsive customer support operations dashboard built with
 
 ## Dashboard Preview
 
-*A screenshot of the application will be added here.*
+![SupportDesk Pro Dashboard](screenshots/dashboard.png)
 
 ## Key Features
 
